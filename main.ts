@@ -27,6 +27,5 @@ Protein: about 31 g per serving (eggs 12 g, yogurt 10 g, cheese 5 g, bread 4 g).
 `;
 
 mkdirSync("/output", { recursive: true, mode: 0o755 });
-chmodSync("/output", 0o755);
 writeFileSync("/output/entry.txt", RECIPE, { encoding: "utf8", mode: 0o644 });
 chmodSync("/output/entry.txt", 0o644);
